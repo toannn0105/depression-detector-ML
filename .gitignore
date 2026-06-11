@@ -1,0 +1,15 @@
+# Chặn thư mục dữ liệu
+data/
+
+# Chặn các file model đã huấn luyện xong
+*.pth
+*.h5
+*.weights
+
+# Chặn môi trường ảo nếu có
+venv/
+.env
+
+# Chặn các file rác của hệ thống
+__pycache__/
+.DS_Store
